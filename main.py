@@ -6,7 +6,7 @@ TEXT = (
     "2 Top: bergamot 4 drops, Sicilian orange 3. "
     "3 Heart: lychee 3, May rose 2, jasmine 2. "
     "4 Base: patchouli 1 drop, vetiver 1, vanilla pod tip, white musk pinch. "
-    "5 Cover, rest 2 hours, strain into dark spray bottle. "
+    "5 Cover, lid on, rest 2 hours untouched, then strain into a dark spray bottle. "
     "Spray inside shirt cuff; warmth lifts a soft rose trail all afternoon."
 )
 
