@@ -1,13 +1,10 @@
 import os
 
 TEXT = (
-    "Cuff Bloom, 10ml spray. "
-    "1 Jam jar: 8ml vodka + half teaspoon glycerine, stir. "
-    "2 Top: bergamot 4 drops, Sicilian orange 3. "
-    "3 Heart: lychee 3, May rose 2, jasmine 2. "
-    "4 Base: patchouli 1 drop, vetiver 1, vanilla pod tip, white musk pinch. "
-    "5 Cover, lid on, rest 2 hours untouched, then strain into a dark spray bottle. "
-    "Spray inside shirt cuff; warmth lifts a soft rose trail all afternoon."
+    "Warm-Palm Coco (10 ml). "
+    "Add 4 drops patchouli, 2 vetiver, 1 vanilla, 4 white musk, 3 May rose, 2 jasmine, 2 lychee, 4 Sicilian orange, 3 bergamot to 10 ml vodka in a roller bottle. "
+    "Roll between warm palms 2 minutes, rest 12 hours, roll again before first use. "
+    "Warming blends the vanilla into patchouli so the drydown turns sweet, not smoky."
 )
 
 
